@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ranjit Nair | Free Product Consultation</title>
-<meta name="description" content="Ranjit Nair is a product leader in Toronto offering one free 30-minute product consultation to founders and product teams.">
-<meta property="og:title" content="Ranjit Nair | Free Product Consultation">
+<title>Ranjit Nair | Product Leader, Toronto</title>
+<meta name="description" content="Ranjit Nair is a product leader in Toronto with 10+ years in fintech, payments, crypto and AI. Open to senior product roles, and offering one free 30-minute product consultation.">
+<meta property="og:title" content="Ranjit Nair | Product Leader, Toronto">
 <meta property="og:description" content="Stuck on a product decision? Work it out in one free 30-minute session with a product leader in fintech, payments and B2B platforms.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ranjitrnair.com/">
@@ -177,6 +177,25 @@ details p { color: var(--muted); margin-top: 8px; }
 @media (max-width: 860px) { .formcol { order: -1; } }
 @media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
 
+/* added: hiring, community, awards */
+.nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 22px; }
+.open { margin-top: 28px; display: flex; gap: 10px; align-items: baseline; font-size: 15.5px; color: var(--muted); max-width: 34em; }
+.open i { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); flex: none; box-shadow: 0 0 0 4px var(--tint); }
+.open b { color: var(--fg); font-weight: 600; }
+.hire { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.hire div { display: grid; gap: 6px; align-content: start; padding-top: 18px; border-top: 1px solid var(--line); }
+.hire p { color: var(--muted); font-size: 15.5px; }
+.hire-cta { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin-top: 32px; }
+.sub { font-family: var(--display); font-size: 1.25rem; font-weight: 700; margin: 44px 0 10px; }
+.awards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+.awards li { padding-block: 16px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 14px; }
+.awards time { font-family: var(--mono); font-size: 13px; color: var(--muted); padding-top: 3px; }
+.awards b { display: block; font-weight: 600; line-height: 1.35; }
+.awards small { display: block; color: var(--muted); font-size: 14.5px; line-height: 1.45; margin-top: 3px; }
+.brand span { white-space: nowrap; }
+@media (max-width: 540px) { .nav { flex-direction: column; align-items: flex-end; gap: 2px; } .nav .toplink { font-size: 14px; } }
+@media (max-width: 860px) { .hire, .awards { grid-template-columns: minmax(0, 1fr); } }
+
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--muted); font-size: 14.5px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 
 @media (max-width: 860px) {
@@ -200,7 +219,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#top" id="top"><img class="mark" src="photo.jpg" alt="" width="38" height="38"><span>Ranjit Nair</span></a>
-    <a class="toplink" href="#book">Request a session</a>
+    <nav class="nav"><a class="toplink" href="#hire">For hiring managers</a><a class="toplink" href="#book">Request a session</a></nav>
   </header>
 
   <main>
@@ -209,11 +228,12 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var
         <div class="byline"><img src="photo.jpg" alt="Portrait of Ranjit Nair" width="92" height="92"><div><b>Ranjit Nair</b><span>Product leader · Toronto</span></div></div>
         <p class="eyebrow">Free product consultation · Toronto and remote</p>
         <h1>Stuck on a product decision? Let's <em>work it out</em> in 30 minutes.</h1>
-        <p class="lede">I'm Ranjit Nair, a product leader with 10+ years in fintech, payments and edtech. I offer <strong>one free session</strong> to founders and product teams who want a second opinion from someone who has built and scaled products. There is no pitch and no sales follow-up.</p>
+        <p class="lede">I'm Ranjit Nair, a product leader with 10+ years in fintech, payments, crypto and edtech, now working on AI products. I offer <strong>one free session</strong> to founders and product teams who want a second opinion from someone who has built and scaled products. There is no pitch and no sales follow-up.</p>
         <div class="cta-row">
           <a class="btn" href="#book">Request a session</a>
           <a class="ghost" href="#topics">See what we can cover</a>
         </div>
+        <p class="open"><i></i><span><b>Open to senior product roles</b> in Toronto or remote across North America. <a href="#hire">See what I'm looking for</a></span></p>
       </div>
 
       <aside class="slot" aria-label="How the session runs">
@@ -235,10 +255,10 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var
     </div>
 
     <div class="proof" aria-label="Track record">
-      <div><b>$10M</b><span>ARR on a B2B trading platform built from zero</span></div>
-      <div><b>400K+</b><span>customers on a consumer fintech app I led product for</span></div>
-      <div><b>850</b><span>user interviews behind the startup I co-founded</span></div>
-      <div><b>28</b><span>people led across engineering, design, compliance and operations</span></div>
+      <div><b>$10M+</b><span>monthly OTC trading volume on a B2B crypto platform built from zero</span></div>
+      <div><b>400K+</b><span>customers and ~$1B in assets on a crypto lending app I led product for</span></div>
+      <div><b>5% → 26%</b><span>course completion after 850 user interviews at the startup I co-founded</span></div>
+      <div><b>28</b><span>people in the cross-functional team I led across engineering, design, compliance and operations</span></div>
     </div>
 
     <section id="topics">
@@ -262,12 +282,75 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var
         <p>I have been a founder, a product manager and a head of product. I have made most of the mistakes you are trying to avoid.</p>
       </div>
       <div class="roles">
-        <div class="role"><time>2022 – now</time><div><h3>Head of Product <span>· Drip</span></h3><p>Took a trading platform for institutional investors from concept to $10M ARR. Built client onboarding and compliance into the product for the EU, Canada and Australia.</p></div></div>
-        <div class="role"><time>2021 – 2022</time><div><h3>Product Manager <span>· Vauld</span></h3><p>Led product with 24 engineers on a consumer savings and lending app that reached $1B in peak assets and 400,000+ customers.</p></div></div>
-        <div class="role"><time>2017 – 2021</time><div><h3>Co-Founder and Head of Product <span>· Enlighten</span></h3><p>Interviewed 850 learners, then built a learning app that raised online course completion from 5% to 26%. Launched in 12 countries.</p></div></div>
-        <div class="role"><time>2015 – 2017</time><div><h3>Project Manager <span>· InApp</span></h3><p>Delivered cloud and enterprise software for clients in retail, healthcare and HR.</p></div></div>
+        <div class="role"><time>Apr 2026 – now</time><div><h3>Principal Product Consultant <span>· Alt Intelligence</span></h3><p>Product consulting at a Toronto-based company building AI products for healthcare, pharma and fintech.</p></div></div>
+        <div class="role"><time>Apr 2024 – Apr 2026</time><div><h3>Product Advisor <span>· Stealth fintech startup · contract</span></h3><p>Designed and built a full trading platform for stocks, ETFs and crypto, including perpetual futures and swaps. Advised on product strategy for compliance and AI.</p></div></div>
+        <div class="role"><time>Oct 2022 – Mar 2024</time><div><h3>Head of Product <span>· Drip, DeFi Holdings</span></h3><p>Took a B2B crypto OTC trading platform for institutional clients from zero to $10M+ in monthly trading volume, leading a cross-functional team of 10. Licensed as a Virtual Asset Service Provider in Lithuania, with KYB onboarding, fiat rails through banking partners, crypto travel-rule compliance and 50+ tokens across multiple chains. Built client onboarding and compliance for the EU, Canada and Australia.</p></div></div>
+        <div class="role"><time>Sep 2021 – Sep 2022</time><div><h3>Product Manager <span>· Vauld, DeFi Holdings</span></h3><p>Led a cross-functional team of 28 on a B2C crypto lending platform with 400K+ customers and about $1B in assets under management. Rebuilt the loans module and launched an in-app learning platform to improve users' crypto literacy.</p></div></div>
+        <div class="role"><time>Dec 2017 – Oct 2021</time><div><h3>Co-Founder and Head of Product <span>· Enlighten Technologies</span></h3><p>Ran 850 user interviews and surveys on why online learners drop out, then built a machine-learning app that raised course completion from 5% to 26%. Piloted in 12 countries with 60 courses, reaching 2,000+ learners in six months, and lifted monthly active users by 16% after UX changes. Secured collaboration with MOOC providers including edX, MITx and FUN MOOC.</p></div></div>
+        <div class="role"><time>Aug 2014 – Nov 2017</time><div><h3>Project Manager <span>· InApp</span></h3><p>Ran end-to-end delivery of a cloud platform on AWS for consumer goods companies, including its point-of-sale system for salons and spas, and improved UX metrics by 25%. Launched an internal ERP in eight months that replaced three HR systems and raised productivity by 30%. Joined as Project Executive in 2014.</p></div></div>
       </div>
-      <p class="note">Outside work, I have volunteered in IEEE leadership since 2008 and received four IEEE awards for education and community work, including the MGA Achievement Award given to three people worldwide in 2015.</p>
+      <p class="note">Outside work, I am an IEEE Senior Member and have volunteered in IEEE leadership since 2008, with nine IEEE awards for education and community work. <a href="#community">See community leadership</a></p>
+    </section>
+
+    <section id="hire">
+      <div class="sec-head">
+        <h2>Open to senior product roles</h2>
+        <p>Alongside consulting, I am looking for my next full-time role. If you are hiring, I would like to hear from you.</p>
+      </div>
+      <div class="hire">
+        <div><h3>Roles</h3><p>Head of Product, Director of Product, or Principal or Group Product Manager.</p></div>
+        <div><h3>Strengths</h3><p>Deepest in fintech, payments, trading and AI products. Open to any domain with complex, regulated or data-heavy products, from healthcare to B2B SaaS.</p></div>
+        <div><h3>Location</h3><p>Based in Toronto. Open to on-site or hybrid in Toronto, or remote across North America.</p></div>
+      </div>
+      <div class="hire-cta">
+        <a class="btn" href="mailto:ranju@ieee.org?subject=Product%20role">Email me about a role</a>
+        <a class="ghost" href="https://www.linkedin.com/in/ranjitrnair" target="_blank" rel="noopener">View my LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="community">
+      <div class="sec-head">
+        <h2>Community leadership</h2>
+        <p>I have volunteered with IEEE since 2008. The work uses the same skills as product: find a real need, design a programme, and scale it through other people.</p>
+      </div>
+      <div class="roles">
+        <div class="role"><time>2026</time><div><h3>Humanitarian Technologies Coordinator <span>· IEEE Region 4</span></h3><p>Led the Region 4 Humanitarian Technologies Workshop in Indianapolis, where every attending section left with a 30-day, 90-day and six-month action plan for local humanitarian projects.</p></div></div>
+        <div class="role"><time>2015</time><div><h3>Chair, Young Professionals <span>· IEEE Region 10, Asia-Pacific</span></h3><p>Started the first Young Professionals track at TENCON, the region's flagship technical conference.</p></div></div>
+        <div class="role"><time>2014 – 2018</time><div><h3>Chair, Membership Development <span>· IEEE Kerala Section</span></h3><p>Helped grow the section to 10,000+ members, the largest in India, and won the IEEE award for outstanding membership recruitment and retention three years running.</p></div></div>
+        <div class="role"><time>2011 – now</time><div><h3>Teacher In-Service Program champion <span>· IEEE Kerala</span></h3><p>Trained 400+ volunteers who went on to reach 60,000+ pre-university students, and trained 500+ teachers from 21 countries in workshops in Bangkok, Sydney and Kerala.</p></div></div>
+        <div class="role"><time>Since 2011</time><div><h3>Eyes Free Science Camps</h3><p>Ran a multi-year programme bringing science and technology education to visually challenged students. It helped persuade the Kerala government to let blind students study science after secondary school.</p></div></div>
+        <div class="role"><time>2015 – 2018</time><div><h3>Founder Secretary <span>· Internet Society, Trivandrum Chapter</span></h3><p>Helped found and run the chapter, which was admitted as an ICANN At-Large Structure in 2015.</p></div></div>
+      </div>
+
+      <h3 class="sub">Awards</h3>
+      <ul class="awards">
+        <li><time>2017</time><div><b>IEEE Power and Energy Society Outstanding Engineer Award</b></div></li>
+        <li><time>2016</time><div><b>IEEE Kerala Section Outstanding Volunteer Award</b></div></li>
+        <li><time>2015</time><div><b>IEEE MGA Achievement Award</b><small>For the E-Scientia hands-on science exhibit for pre-university students</small></div></li>
+        <li><time>2015–17</time><div><b>IEEE Outstanding Section Membership Recruitment and Retention Award</b></div></li>
+        <li><time>2014</time><div><b>IEEE EAB Meritorious Achievement Award in Continuing Education</b><small>For faculty training modules that improve teaching and learning</small></div></li>
+        <li><time>2013</time><div><b>Outstanding Young Professional, IEEE Kerala Section</b></div></li>
+        <li><time>2012</time><div><b>IEEE MGA GOLD Achievement Award</b><small>A global award given to six people each year</small></div></li>
+        <li><time>2012</time><div><b>IEEE Region 10 GOLD Volunteer Award</b></div></li>
+        <li><time>2009</time><div><b>IEEE Madras Section Exemplary Student Branch Award</b></div></li>
+      </ul>
+    </section>
+
+    <section id="speaking">
+      <div class="sec-head">
+        <h2>Speaking and publications</h2>
+      </div>
+      <div class="roles">
+        <div class="role"><time>2025</time><div><h3>AI as your unfair advantage: building products 10x faster <span>· Purdue University IEEE</span></h3><p>A talk for student founders on taking a product from problem to launch with AI-assisted tools, and why AI speeds up execution but not judgment.</p></div></div>
+        <div class="role"><time>2016</time><div><h3>Achieving critical mass: a 5-year strategy to raise awareness of engineering as a career <span>· IEEE Xplore</span></h3><p>How a state-wide programme with the Government of Kerala trained 393 volunteers and reached 60,000+ pre-university students.</p></div></div>
+        <div class="role"><time>2016</time><div><h3>Elevating visually challenged children towards science and technology education <span>· IEEE Xplore</span></h3><p>A review of a programme, run since 2011 with universities, NGOs, parents and teachers, that opened science education to blind students in India.</p></div></div>
+      </div>
+
+      <h3 class="sub">Education</h3>
+      <div class="roles">
+        <div class="role"><time>2013</time><div><h3>Master of Engineering, VLSI Design <span>· Anna University</span></h3></div></div>
+        <div class="role"><time>2009</time><div><h3>Bachelor of Engineering, Electronics and Communication <span>· Anna University</span></h3><p>Languages: English, Malayalam, Tamil and Hindi.</p></div></div>
+      </div>
     </section>
 
     <section id="questions">
